@@ -1,69 +1,45 @@
-<h1 align="left">Hi, I'm Saksham Agrawal 👋</h1>
+# Hi, I'm Saksham Agrawal 👋
 
-<p align="left">
-B.Tech CSE (Hons.) — AI & Analytics specialization<br/>
-GLA University, Mathura · 2nd Year
-</p>
+I build web apps with Python and React, with a focus on backend development. I'm in my second year of B.Tech CSE (Hons.) at GLA University, Mathura, specializing in AI and Data Analytics.
 
----
+[LinkedIn](https://www.linkedin.com/in/saksham-agarwal91108/) · [Email](mailto:saksham91108@gmail.com) · [LeetCode](https://leetcode.com/u/Saksham91108/)
 
-### 🚀 About Me
+## What I'm working on
 
-- 🎓 Currently in my 2nd year of B.Tech CSE (Hons.), specializing in **AI & Analytics**
-- 💻 Comfortable with **Python (OOPs), JavaScript, HTML, CSS, SQL, React, MongoDB**
-- 🌱 Actively contributing to open-source projects and learning as I go
-- 🎯 Working towards contributing to **GSoC**
-- 📫 Reach me at **saksham91108@gmail.com**
+**[SplitGreen](https://github.com/saksham91108/SplitGreen/tree/clean-structure) · Shared expenses for groups**
 
----
+I lead backend development on a team of four. SplitGreen lets friends scan a receipt, split the bill and track who owes whom. I'm working on making balances easier to follow on mobile and testing the settlement logic with pytest.
 
-### 🛠️ Tech Stack
+[Authentication code](https://github.com/saksham91108/SplitGreen/blob/main/backend/routers/auth.py) · `FastAPI` `MongoDB` `React` `pytest`
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+**Research · Visual feature binding**
 
----
+If a photo shows a red cup next to a blue book, does the model still get both colours right when the image is blurry? My team and I tested how well Qwen2.5-VL and LLaVA matched objects to their attributes when we blurred, rotated, brightened or added noise to the same images.
 
-### 🌟 Featured Project
+## Selected projects
 
-**[SplitGreen (ExpenseSplit)](https://github.com/saksham91108/SplitGreen)**
-A smart bill-splitting app that scans receipts using OCR and automatically splits expenses among a group.
-`React.js` · `Node.js` · `Tesseract.js (OCR)`
+| Project | What I worked on |
+| --- | --- |
+| **CityFever** | I led a six-person team that built a tool to route civic complaints, flag urgent cases and group duplicate reports. We won **first place at ML Manthan 4.0**. |
+| **[ResumeWright](https://github.com/saksham91108/resumewright)** | I [added a FastAPI web interface](https://github.com/saksham91108/resumewright/pull/3) where you upload a résumé, choose one of four templates and download a portfolio as HTML and CSS. |
+| **[Career-AI](https://github.com/saksham91108/career-ai)** | I built a résumé review tool that compares your experience with a target role, explains gaps and lets you ask follow-up questions. |
 
----
+## Open source
 
-### 🤝 Open Source Contributions
+I contributed to GirlScript Summer of Code 2026 and worked on testing tools for TermUI.
 
-Merged pull requests to community projects:
+- **TermUI** · Added helpers to find [one component](https://github.com/Karanjot786/TermUI/pull/575) or [all matching components](https://github.com/Karanjot786/TermUI/pull/1058) by text or type in tests.
+- **[DoubtDesk #574](https://github.com/knoxiboy/DoubtDesk/pull/574)** · Added a GSSoC contributor checklist, separate starting points for students and teachers, and a student toolkit sidebar.
+- **[NexaSphere](https://github.com/saksham91108/NexaSphere/compare/main...fix/remove-delete-body-validation)** · Removed a redundant request body check when deleting an activity event.
 
-| Project | Contribution | Type |
-|---|---|---|
-| [termui](https://github.com/saksham91108/termui) | Added `queryAllByText` and `queryAllByType` to `TestInstance` | `feature` `testing` |
-| [termui](https://github.com/saksham91108/termui) | Added `frameSerializer`, `queryByText`, and `queryByType` | `feature` `testing` |
-| [doubtdesk](https://github.com/saksham91108/doubtdesk) | Built GSSoC checklist, student/teacher CTAs, and Student Toolkit sidebar | `docs` `design` |
-| [nexasphere](https://github.com/saksham91108/nexasphere) | Fixed redundant request body validation on DELETE activity events | `bug fix` |
+## Tools I use
 
----
-
-### 📊 Quick Stats
+**Backend** · Python, FastAPI, MongoDB, SQLAlchemy, SQL<br>
+**Frontend & mobile** · TypeScript, JavaScript, React, React Native, Expo<br>
+**Testing & development** · pytest, Git, Postman, Vite
 
 <p align="left">
   <img src="https://img.shields.io/github/followers/saksham91108?label=Followers&style=social" alt="Followers"/>
   <img src="https://img.shields.io/github/stars/saksham91108?label=Stars&style=social" alt="Stars"/>
   <img src="https://komarev.com/ghpvc/?username=saksham91108&label=Profile+Views&color=brightgreen" alt="Profile Views"/>
 </p>
-
-📈 Check out my full [contribution graph](https://github.com/saksham91108) and activity on my profile.
-
----
-
-### 🔗 Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saksham-agarwal91108/)
-[![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:saksham91108@gmail.com)
